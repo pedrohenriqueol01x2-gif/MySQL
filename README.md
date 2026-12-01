@@ -1,29 +1,36 @@
 # Projetos de Banco de Dados — MySQL
 
-Repositório de projetos acadêmicos desenvolvidos para praticar modelagem relacional, SQL e manipulação de dados com MySQL.
+Projetos acadêmicos de Pedro Henrique Oliveira Linhares, estudante de Ciência da Computação na UDF, para praticar modelagem relacional, criação de tabelas, integridade referencial e consultas SQL.
 
 ## Projetos
 
-| Projeto | Banco de dados | Conteúdo |
+| Projeto | Banco | Conteúdo |
 | --- | --- | --- |
-| [Loja Somy](./loja-somy/) | `db_loja_somy` | Sistema de loja de videogames, com 12 tabelas, inserções, consultas SQL, trigger e procedure |
-| [Fórmula 1](./formula-1/) | `db_formula_1` | Sistema de países, equipes, pilotos, corridas e participações, com 5 tabelas e exercícios de SQL |
+| [Loja Somy](./loja-somy/) | `db_loja_somy` | 12 tabelas, dados de demonstração, consultas, validação de estoque com trigger e consulta de estoque baixo com procedure |
+| [Fórmula 1](./formula-1/) | `db_formula_1` | 5 tabelas, dados de exercício, relacionamentos, filtros, junções e médias salariais |
 
-## Tecnologias e conceitos
+## Conceitos praticados
 
-- MySQL e SQL
-- Criação de tabelas e relacionamentos com `PRIMARY KEY` e `FOREIGN KEY`
-- Inserção e atualização de registros com `INSERT` e `UPDATE`
-- Consultas com `SELECT`, `WHERE`, `JOIN`, `GROUP BY` e funções de agregação
-- `TRIGGER` e `PROCEDURE` (Loja Somy)
+- DDL: `CREATE DATABASE`, `CREATE TABLE` e `ALTER TABLE`.
+- DML: `INSERT` e `UPDATE`.
+- Integridade: `PRIMARY KEY`, `FOREIGN KEY`, `NOT NULL` e `UNIQUE`.
+- Consultas: filtros, ordenação, junções, agrupamentos e funções de agregação.
+- Programação no banco: `TRIGGER`, `PROCEDURE` e `SIGNAL` no projeto Somy.
 
-## Como executar
+## Como estudar e executar
 
-1. Instale um servidor MySQL e utilize o MySQL Workbench ou outro cliente compatível.
-2. Abra o script `.sql` da pasta do projeto escolhido.
-3. Confira se já existe um banco com o mesmo nome, porque o script cria o banco de dados.
-4. Execute o script em um ambiente de testes, seguindo as observações de cada projeto.
+1. Tenha um servidor MySQL e um cliente, como o MySQL Workbench.
+2. Leia o README do projeto escolhido e suas observações.
+3. Abra `loja-somy/sql/loja_somy.sql` ou `formula-1/sql/formula_1.sql`.
+4. Use uma instância de estudos em que o banco correspondente ainda não exista.
+5. Execute por blocos, na ordem do arquivo, conferindo as mensagens do cliente.
 
-> **Atenção:** os arquivos foram preservados como enviados. A execução integral **não foi validada** em um servidor MySQL. Consulte as notas de revisão em cada pasta antes de executá-los.
+Os projetos são independentes. Os scripts não são preparados para reexecução integral no mesmo banco: a criação de objetos e a repetição de inserções podem gerar conflitos.
 
-> **Privacidade:** o arquivo da Loja Somy contém registros com nomes, CPFs, telefones, e-mails e endereços. Confirme que são todos dados fictícios/autorizados antes de tornar este repositório público.
+## Estado da revisão
+
+A coluna `cod_pais` foi corrigida na consulta da Alemanha no projeto F1. Os cadastros pessoais e empresariais de exemplo da Somy foram substituídos por identificadores fictícios, com e-mails em `example.com`.
+
+A revisão não equivale a uma validação integral em servidor MySQL. As pendências e os testes didáticos estão descritos nos READMEs de cada projeto. A versão mínima compatível do MySQL ainda não foi confirmada por execução.
+
+A substituição dos dados no arquivo atual não remove versões anteriores do histórico de commits.
