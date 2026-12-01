@@ -1,6 +1,6 @@
 # Projetos de Banco de Dados — MySQL
 
-Projetos acadêmicos de Pedro Henrique Oliveira Linhares, estudante de Ciência da Computação na UDF, para praticar modelagem relacional, criação de tabelas, integridade referencial e consultas SQL.
+Projetos acadêmicos de Pedro Henrique, estudante de Ciência da Computação na UDF, para praticar modelagem relacional, criação de tabelas, integridade referencial e consultas SQL.
 
 ## Projetos
 
